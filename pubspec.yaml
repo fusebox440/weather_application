@@ -1,0 +1,45 @@
+name: weather_app
+description: "A new Flutter project."
+publish_to: 'none' # This line prevents publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  geolocator: ^11.0.0
+  flutter_spinkit: ^5.2.0
+  intl: ^0.18.1
+  flutter_svg: ^2.0.7
+  cached_network_image: ^3.3.1
+  provider: ^6.1.2
+  package_info_plus: ^8.3.0
+  weather_icons: ^3.0.0
+  google_fonts: ^6.2.1
+  flutter_native_splash: ^2.4.0
+  cupertino_icons: ^1.0.8
+  fluttertoast: ^8.2.12
+  fl_chart: ^0.68.0
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# The 'flutter' section is a top-level key.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+# The 'flutter_native_splash' configuration is also a top-level key.
+flutter_native_splash:
+  color: "#4682B4"
+  image: assets/images/logo.jpg
